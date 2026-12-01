@@ -20,9 +20,9 @@ I am also running a [blog](https://baptistecolle.com) where I write about my exp
 
 ## Here is a joke for you 😜 
 <!-- JOKE:START -->
-**Q:** Why do programmers prefer using the dark mode?
+**Q:** What is the best prefix for global variables?
 
-**A:** Because light attracts bugs.
+**A:** //
 <!-- JOKE:END -->
 
 > [!NOTE] 
