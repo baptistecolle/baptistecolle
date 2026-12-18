@@ -20,9 +20,9 @@ I am also running a [blog](https://baptistecolle.com) where I write about my exp
 
 ## Here is a joke for you 😜 
 <!-- JOKE:START -->
-**Q:** Why do they call it hyper terminal?
+**Q:** Why are modern programming languages so materialistic?
 
-**A:** Too much Java.
+**A:** Because they are object-oriented.
 <!-- JOKE:END -->
 
 > [!NOTE] 
